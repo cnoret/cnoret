@@ -1,7 +1,5 @@
 # Hi, I'm Christophe Noret 👋
 
----
-
 ## 👤 About Me
 
 Retail background turned data practitioner. I care as much about the question behind the data as the pipeline that moves it.
@@ -12,26 +10,20 @@ Retail background turned data practitioner. I care as much about the question be
 
 ---
 
-## 🛠️ What I Work With
+## 🛠️ Tech Stack
 
-### 📊 Analytics & BI
+![SQL](https://img.shields.io/badge/SQL-57606A?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-57606A?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-57606A?style=flat-square&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Fpower-bi.json) ![Plotly](https://img.shields.io/badge/Plotly-57606A?style=flat-square&logo=plotly&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-57606A?style=flat-square&logo=scikit-learn&logoColor=white)
 
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Power BI](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Fpower-bi.json)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-57606A?style=flat-square&logo=postgresql&logoColor=white) ![dbt](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Fdbt.json) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-57606A?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-57606A?style=flat-square&logo=docker&logoColor=white) ![Amazon AWS](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Faws.json) ![MLflow](https://img.shields.io/badge/MLflow-57606A?style=flat-square&logo=mlflow&logoColor=white)
 
-### 🏗️ Data Engineering & DataOps
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Airbyte](https://img.shields.io/badge/Airbyte-615EFF?style=flat-square&logo=airbyte&logoColor=white) ![Amazon AWS](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Faws.json) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### 📚 Familiar With
-
-![dbt](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcnoret%2Fcnoret%2Fmain%2Fbadges%2Fdbt.json) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+Also familiar with: Airbyte, Snowflake, BigQuery, GitHub Actions.
 
 ---
 
 ## 🏅 Certifications
 
-[![IBM Data Analyst](https://img.shields.io/badge/IBM-Data_Analyst-054ADA?style=flat-square)](https://www.credly.com/badges/1694e533-411a-4f2d-b6fe-039c368c2337)
-[![Google AI Essentials](https://img.shields.io/badge/Google-AI_Essentials-EA4335?style=flat-square&logo=Google&logoColor=white)](https://www.credly.com/badges/5b7aa27b-5942-4ed9-90de-0a35d55929a5)
+[![IBM Data Analyst](https://img.shields.io/badge/IBM-Data_Analyst-57606A?style=flat-square&logo=ibm&logoColor=white)](https://www.credly.com/badges/1694e533-411a-4f2d-b6fe-039c368c2337)
+[![Google AI Essentials](https://img.shields.io/badge/Google-AI_Essentials-57606A?style=flat-square&logo=Google&logoColor=white)](https://www.credly.com/badges/5b7aa27b-5942-4ed9-90de-0a35d55929a5)
 
 ---
 
